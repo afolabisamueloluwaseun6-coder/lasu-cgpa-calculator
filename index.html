@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="LASU CGPA Calculator & Transcript Simulator — Build your Lagos State University transcript semester-by-semester, upload PDF results, simulate future semesters, and calculate your target CGPA. Built by LAMP EDTECH.">
+    <meta name="author" content="Afolabi Samuel Oluwaseun">
+    <meta name="robots" content="index, follow">
+    <meta name="google-adsense-account" content="ca-pub-9913793098569697">
+    <meta name="keywords" content="LASU CGPA calculator, LASU transcript builder, LASU GPA simulator, LASU academic profiling, Lagos State University CGPA, LASU result simulator, semester GPA calculator, LASU course entry, transcript generator, CGPA prediction, LAMP EDTECH, Afolabi Samuel Oluwaseun">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    
+    <title>LASU CGPA Calculator & Transcript Simulator | LAMP EDTECH</title>
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lasu-transcript-calculator.netlify.app/">
+    <meta property="og:title" content="LASU CGPA Calculator & Transcript Simulator | Free Online Tool">
+    <meta property="og:description" content="Build your LASU transcript, upload PDF results, simulate future semesters, and calculate your target CGPA. Semester-by-semester academic profiling tool. Built by LAMP EDTECH.">
+    <meta property="og:image" content="https://lasu-transcript-calculator.netlify.app/lasu-transcript-og.jpg">
+    <meta property="og:image:alt" content="LASU CGPA Calculator & Transcript Simulator by LAMP EDTECH">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="LAMP EDTECH — LASU Transcript & CGPA Simulator">
+    <meta property="og:locale" content="en_NG">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://lasu-transcript-calculator.netlify.app/">
+    <meta name="twitter:title" content="LASU CGPA Calculator & Transcript Simulator | LAMP EDTECH">
+    <meta name="twitter:description" content="Build your LASU transcript, simulate semesters, and calculate target CGPA. Upload PDF results for auto-extraction. Updated 2026.">
+    <meta name="twitter:image" content="https://lasu-transcript-calculator.netlify.app/lasu-transcript-og.jpg">
+    <meta name="twitter:image:alt" content="LASU CGPA Calculator interface">
+
+    <!-- Favicon & Icons -->
+    <link rel="icon" type="image/svg+xml" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="canonical" href="https://lasu-transcript-calculator.netlify.app/">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js & PDF.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data / Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "LASU CGPA Calculator & Transcript Simulator",
+      "url": "https://lasu-transcript-calculator.netlify.app/",
+      "description": "Build your Lagos State University (LASU) transcript semester-by-semester, upload PDF results for auto-extraction, simulate future semesters with machine prediction, and calculate your target CGPA.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "NGN"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Afolabi Samuel Oluwaseun",
+        "url": "https://lasu-transcript-calculator.netlify.app/",
+        "jobTitle": "Full-Stack Developer & Mathematics Educator",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Lagos State University (LASU)"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "LAMP EDTECH",
+        "url": "https://lasu-transcript-calculator.netlify.app/"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "LASU Academic Transcript & CGPA Management",
+        "description": "Complete Lagos State University academic profiling system featuring manual course entry, PDF result upload with auto-extraction, semester-by-semester GPA tracking, cumulative CGPA calculation, degree classification, and future semester simulation with machine prediction."
+      },
+      "keywords": "LASU CGPA, LASU transcript, LASU GPA simulator, academic profiling, semester GPA, course entry, transcript generator, CGPA prediction, PDF extraction",
+      "featureList": [
+        "Manual course entry with grade selection",
+        "PDF result upload with auto-extraction",
+        "Semester-by-semester GPA tracking",
+        "Cumulative CGPA calculation",
+        "Degree classification display",
+        "Future semester simulation",
+        "Machine prediction mode",
+        "Target CGPA simulator",
+        "Visual chart representation",
+        "Mobile-responsive design"
+      ]
+    }
+    </script>
+
+    <!-- Breadcrumb Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lasu-transcript-calculator.netlify.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "LASU CGPA Calculator & Transcript Simulator",
+          "item": "https://lasu-transcript-calculator.netlify.app/"
+        }
+      ]
+    }
+    </script>
+
+    <!-- FAQ Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does the LASU CGPA Calculator work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The LASU CGPA Calculator allows you to build your academic transcript semester-by-semester. Enter your courses with units and grades (A=5, B=4, C=3, D=2, E=1, F=0), and the system automatically calculates your GPA per semester and cumulative CGPA. You can also upload your LASU result PDF for auto-extraction of courses and grades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is LASU CGPA calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LASU CGPA is calculated by dividing Total Credit Points (CTCP) by Total Number of Units (CTNU). CTCP is the sum of (course units × grade point) for all courses. The CGPA is on a 5.0 scale: First Class (4.50-5.00), Second Class Upper (3.50-4.49), Second Class Lower (2.40-3.49), Third Class (1.50-2.39), Pass (1.00-1.49)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I upload my LASU PDF result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! The PDF Upload mode allows you to upload your official LASU result PDF. The system automatically extracts course codes, units, grades, and academic summary (CTNU, CTCP, CGPA). You can then load all semesters or just the current semester for further simulation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Machine Prediction feature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Machine Prediction feature simulates your remaining semesters automatically. Based on your target CGPA, it generates predicted grades for future courses and shows your expected final CGPA. You can choose between machine prediction (auto-fill) or manual entry for remaining semesters."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="main-header">
+            <h1><i class="fa-solid fa-graduation-cap"></i> LASU Transcript Builder & CGPA Simulator</h1>
+            <p class="subtitle">Lagos State University - Academic Profiling System | Powered by LAMP EDTECH</p>
+        </div>
+
+        <div class="mode-selector">
+            <button class="mode-btn active" data-mode="manual">
+                <span class="mode-icon"><i class="fa-solid fa-pen-to-square"></i></span>
+                Manual Course Entry
+                <small>Build transcript course by course</small>
+            </button>
+            <button class="mode-btn" data-mode="pdf">
+                <span class="mode-icon"><i class="fa-solid fa-file-pdf"></i></span>
+                Upload PDF Result
+                <small>Auto-extract from LASU PDF</small>
+            </button>
+        </div>
+
+        <div class="content-area">
+            <section class="summary-card">
+                <h2><i class="fa-solid fa-chart-bar"></i> Academic Summary</h2>
+                <div class="summary-grid">
+                    <div class="stat-box">
+                        <span class="label">Total Units (CTNU)</span>
+                        <span class="value" id="global-ctnu">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="label">Total Points (CTCP)</span>
+                        <span class="value" id="global-ctcp">0</span>
+                    </div>
+                    <div class="stat-box highlight">
+                        <span class="label">Current CGPA</span>
+                        <span class="value" id="global-cgpa">0.00</span>
+                    </div>
+                </div>
+                <div class="status-bar">
+                    <span id="global-class"><i class="fa-solid fa-award"></i> Class of Degree: -</span> | 
+                    <span id="global-status"><i class="fa-solid fa-circle-check"></i> Status: -</span>
+                </div>
+                <div class="level-progress" id="level-progress"></div>
+            </section>
+
+            <!-- PDF Upload Mode -->
+            <div id="pdf-mode" class="form-section hidden">
+                <h3><i class="fa-solid fa-cloud-upload-alt"></i> Upload LASU Result PDF</h3>
+                <div class="upload-area" id="upload-area">
+                    <span class="upload-icon"><i class="fa-solid fa-folder-open"></i></span>
+                    <p><strong>Click to upload or drag & drop your LASU Result PDF</strong></p>
+                    <p class="upload-hint">Format: Course codes, units, grades will be auto-extracted</p>
+                    <input type="file" id="pdf-file" accept=".pdf" class="hidden">
+                </div>
+                <div id="pdf-status"></div>
+                <div id="pdf-preview" class="pdf-preview hidden">
+                    <h4><i class="fa-solid fa-file-lines"></i> Extracted PDF Content:</h4>
+                    <pre id="pdf-content"></pre>
+                </div>
+                <div id="pdf-actions" class="form-row hidden" style="margin-top:15px;">
+                    <button class="btn btn-success" id="load-all-semesters"><i class="fa-solid fa-download"></i> Load All Semesters from PDF</button>
+                    <button class="btn btn-gold" id="load-current-semester"><i class="fa-solid fa-file-import"></i> Load Only Current Semester</button>
+                </div>
+            </div>
+
+            <!-- Manual Controls -->
+            <div id="manual-controls" class="form-row">
+                <input type="text" id="newSemesterName" placeholder="e.g. 100 Level - First Semester">
+                <button class="btn btn-primary" id="addSemesterBtn"><i class="fa-solid fa-plus"></i> Add New Semester</button>
+                <button class="btn btn-predict" id="simulateAllBtn"><i class="fa-solid fa-robot"></i> Simulate All Remaining Semesters</button>
+            </div>
+
+            <!-- Transcript Board -->
+            <div id="transcript-board"></div>
+
+            <!-- Simulator -->
+            <section class="form-section">
+                <h3><i class="fa-solid fa-bullseye"></i> Target CGPA Simulator</h3>
+                <p class="sim-description">Based on your current standing, calculate what you need to achieve your target</p>
+                <div class="form-row">
+                    <select id="targetCGPA">
+                        <option value="4.50">First Class (4.50 - 5.00)</option>
+                        <option value="3.50" selected>Second Class Upper (3.50 - 4.49)</option>
+                        <option value="2.40">Second Class Lower (2.40 - 3.49)</option>
+                        <option value="1.50">Third Class (1.50 - 2.39)</option>
+                        <option value="1.00">Pass (1.00 - 1.49)</option>
+                    </select>
+                    <button class="btn btn-success" id="simulateBtn"><i class="fa-solid fa-calculator"></i> Simulate Required GPA</button>
+                </div>
+                <div id="simResult"></div>
+                <div id="simulationProgress"></div>
+                <div class="chart-container">
+                    <canvas id="cgpaChart"></canvas>
+                </div>
+            </section>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p><i class="fa-solid fa-code"></i> Built with <i class="fa-solid fa-heart" style="color: #ff4757;"></i> by <strong>LAMP EDTECH</strong></p>
+            <p><small>Afolabi Samuel Oluwaseun &copy; 2026 | Lagos State University</small></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
